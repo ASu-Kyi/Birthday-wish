@@ -4,7 +4,7 @@ import random
 import smtplib
 
 MY_EMAIL = "sunandarwin20220925@gmail.com"
-PASSWORD = "ifcu drur jxsw ufya"
+MY_PASSWORD = "ifcu drur jxsw ufya"
 
 ##################### Normal Starting Project ######################
 
