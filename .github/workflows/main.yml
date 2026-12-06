@@ -3,6 +3,9 @@ import datetime as dt
 import random
 import smtplib
 
+MY_EMAIL = os.environ.get("MY_EMAIL")
+MY_PASSWORD = os.environ.get("MY_PASSWORD")
+
 ##################### Normal Starting Project ######################
 
 # 1. Update the birthdays.csv with your friends & family's details. 
