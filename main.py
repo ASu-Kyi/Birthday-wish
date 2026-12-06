@@ -2,6 +2,7 @@ import pandas
 import datetime as dt
 import random
 import smtplib
+import os
 
 MY_EMAIL = os.environ.get("MY_EMAIL")
 MY_PASSWORD = os.environ.get("MY_PASSWORD")
@@ -74,11 +75,11 @@ if today in birthdays_dict:
 # HINT 2: Remember to call .starttls()
         connection.starttls()
 # HINT 3: Remember to login to your email service with email/password. Make sure your security setting is set to allow less secure apps.
-        connection.login(MY_EMAIL, PASSWORD)
+        connection.login(MY_EMAIL, MY_PASSWORD)
 # HINT 4: The message should have the Subject: Happy Birthday then after \n\n The Message Body.
         connection.sendmail(
             from_addr=MY_EMAIL,
-            to_addrs=MY_EMAIL,
+            to_addrs=birthdays_person["email"],
             msg=f"Subject: Happy Birthday\n\n{content}"
         )
 
